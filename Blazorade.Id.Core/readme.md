@@ -8,6 +8,10 @@ Get started with Blazorade Id by visiting the Getting Started page on the [Blazo
 
 ## Version Highlights
 
+### v2.0.1
+
+- Updated Microsoft.Extensions and `Microsoft.Bcl.Cryptography` dependencies to v10.0.16, and `System.IdentityModel.Tokens.Jwt` to v8.25.0, to address known vulnerabilities and keep dependencies current.
+
 ### v2.0.0
 
 - Retargeted Blazorade ID Core to .NET 10. This is a breaking change; applications using this release must target .NET 10 or later.
